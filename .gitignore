@@ -1,0 +1,16 @@
+.idea/
+__pycache__/
+*.pyc
+
+weights/
+perch_onnx/
+*.pth
+*.pkl
+*.onnx
+
+data/
+*.csv
+temp_mel_spec.png
+
+venv/
+.venv/
